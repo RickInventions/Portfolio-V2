@@ -1,0 +1,83 @@
+{
+  "owner": {
+    "name": "ALEX NOIR",
+    "title": "Digital Cathedral Builder",
+    "tagline": "BUILDING DIGITAL CATHEDRALS",
+    "bio": "I craft meticulously engineered digital experiences that merge industrial precision with gothic aesthetics. Every line of code is a blueprint, every interaction a carefully orchestrated mechanism.",
+    "email": "hello@johndoe.dev",
+    "location": "The Void",
+    "availability": "Open for monumental projects"
+  },
+  "about": {
+    "title": "THE ARCHITECT",
+    "description": "With over a decade of experience in the digital realm, I specialize in creating experiences that transcend the ordinary. My work sits at the intersection of art and engineering—where every pixel is purposeful and every animation tells a story. I believe in the power of dark, precise design to create truly memorable digital spaces.",
+    "principles": [
+      "Precision over decoration",
+      "Motion with purpose",
+      "Silence speaks volumes",
+      "Details define excellence"
+    ],
+    "image": "/about-image.jpg"
+  },
+  "skills": [
+    {
+      "category": "CORE ENGINEERING",
+      "items": ["React / Next.js", "TypeScript", "Node.js", "Three.js", "WebGL"]
+    },
+    {
+      "category": "DESIGN SYSTEMS",
+      "items": ["Tailwind CSS", "Framer Motion", "GSAP", "CSS Architecture"]
+    },
+    {
+      "category": "INFRASTRUCTURE",
+      "items": ["AWS / Vercel", "PostgreSQL", "Redis", "CI/CD Pipelines"]
+    },
+    {
+      "category": "CRAFTSMANSHIP",
+      "items": ["Performance Optimization", "Accessibility", "SEO", "Code Architecture"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "cathedral",
+      "title": "Cathedral CMS",
+      "description": "A content management system designed for modern publishing, featuring real-time collaboration and a revolutionary editing experience.",
+      "tech": ["React", "Node.js", "WebSocket", "PostgreSQL"],
+      "year": "2024",
+      "status": "Live",
+      "image": "/project-cathedral.jpg"
+    },
+    {
+      "id": "forge",
+      "title": "The Forge",
+      "description": "An AI-powered design tool that generates production-ready component libraries from natural language descriptions.",
+      "tech": ["Next.js", "OpenAI", "TypeScript", "Tailwind"],
+      "year": "2024",
+      "status": "In Development",
+      "image": "/project-forge.jpg"
+    },
+    {
+      "id": "nexus",
+      "title": "Nexus Analytics",
+      "description": "A real-time analytics platform that transforms complex data into actionable insights through elegant visualizations.",
+      "tech": ["React", "D3.js", "WebGL", "Python"],
+      "year": "2023",
+      "status": "Live",
+      "image": "/project-nexus.jpg"
+    },
+    {
+      "id": "phantom",
+      "title": "Phantom Commerce",
+      "description": "A headless e-commerce engine optimized for performance, featuring sub-second page loads and seamless checkout.",
+      "tech": ["Next.js", "Stripe", "Shopify", "Redis"],
+      "year": "2023",
+      "status": "Live",
+      "image": "/project-phantom.jpg"
+    }
+  ],
+  "contact": {
+    "title": "FORGE A CONNECTION",
+    "subtitle": "Your next project deserves impeccable engineering. Let's build something monumental.",
+    "cta": "INITIATE SEQUENCE"
+  }
+}
